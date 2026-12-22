@@ -26,12 +26,10 @@
 
 ---
 
-### Open-Source Highlights
+### Open-Source Activity
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — Linux x86_64 fixes, tests, docs, and **340+ independent volunteer PR reviews** (including catching real test/build failures and confirming fixes), with authored PRs merged into `v0.9.0-rc.2` (`#4713`, `#4714`, `#4851`).
-- **[grafana/grafana](https://github.com/grafana/grafana)** — Documentation & observability contributions (`#141006`).
-- **[Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)** — Linux gaming, launcher fixes, and testing contributions.
-- **[linuxmint/timeshift](https://github.com/linuxmint/timeshift)** & **[linuxmint/warpinator](https://github.com/linuxmint/warpinator)** — Bug fixes & reliability PRs (`#609`, `#271`).
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — Linux x86_64 fixes, tests, docs, and **340+ independent volunteer PR reviews** (catching real test/build failures and re-testing fixes), with contributions included in `v0.9.0-rc.2`.
+- Active contributor & reviewer across **Linux and infrastructure projects** including **[grafana/grafana](https://github.com/grafana/grafana)**, **[Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)**, and **[linuxmint](https://github.com/linuxmint)**.
 - **[max-anotacoes-linux](https://github.com/maxxcleiton/max-anotacoes-linux)** — Personal Linux notes, scripts, and engineering handoffs.
 
 ---
