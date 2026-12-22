@@ -21,23 +21,24 @@
 ### About Me
 
 - Infrastructure Analyst focused on **Linux, observability, networking, and CI/CD**.
-- Active **open-source contributor** testing, reviewing, and fixing Linux issues across Rust, TypeScript/Node.js, and Python projects.
+- Active **open-source contributor** testing, reviewing, and fixing Linux issues across Go, Rust, TypeScript/Node.js, Python, and Vala projects.
 - Daily Linux user (x86_64) who enjoys automation, reproducible testing, and well-documented workflows.
 
 ---
 
 ### Open-Source Activity
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — Linux x86_64 fixes, tests, docs, and **340+ independent volunteer PR reviews** (catching real test/build failures and re-testing fixes), with contributions included in `v0.9.0-rc.2`.
-- Active contributor & reviewer across **Linux and infrastructure projects** including **[grafana/grafana](https://github.com/grafana/grafana)**, **[Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)**, and **[linuxmint](https://github.com/linuxmint)**.
-- **[max-anotacoes-linux](https://github.com/maxxcleiton/max-anotacoes-linux)** — Personal Linux notes, scripts, and engineering handoffs.
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — **#6 Contributor** (6 commits on `main`, contributions shipped in `v0.9.0`) and **365+ volunteer PR reviews** with real Linux x86_64 testing.
+- **Observability & Infrastructure reviews/contributions** — **[grafana/grafana](https://github.com/grafana/grafana)** (3 open PRs + verified Go backend reviews), **[prometheus/prometheus](https://github.com/prometheus/prometheus)** (21 PR reviews), **[prometheus/node_exporter](https://github.com/prometheus/node_exporter)** (11 Linux PR reviews), and **[grafana/alloy](https://github.com/grafana/alloy)** (verified Go tests/reviews).
+- **Linux Desktop & Gaming** — **[linuxmint](https://github.com/linuxmint)** (open PRs + Vala/Meson build reviews in `timeshift`, `mintupgrade`, `bulky`) and **[Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)**.
+- **[max-anotacoes-linux](https://github.com/maxxcleiton/max-anotacoes-linux)** — Personal Linux notes, scripts, reviewed PR logs, and engineering handoffs.
 
 ---
 
 ### Tech Stack
 
-- **Infrastructure & Observability:** Linux (Mint, Pop!_OS, Red Hat, Rocky Linux), Zabbix, Grafana, pfSense, Firewalls, Jenkins, GitLab CI, Bash
-- **Development & Automation:** TypeScript, JavaScript, Node.js, Python, Rust (basics/testing), PostgreSQL, Git
+- **Infrastructure & Observability:** Linux (Mint, Pop!_OS, Red Hat, Rocky Linux), Grafana, Prometheus, Node Exporter, Grafana Alloy, Zabbix, pfSense, Firewalls, Jenkins, GitLab CI, Bash
+- **Development & Automation:** Go, TypeScript, JavaScript, Node.js, Python, Rust (testing/builds), Vala/Meson, PostgreSQL, Git
 - **Systems:** Virtualization, automation scripts, reproducible Linux test workflows
 
 ---
